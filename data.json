@@ -1,0 +1,188 @@
+[
+    {
+        "nome": "A Linguagem das Flores: O que sua Planta está Dizendo?",
+        "descricao": ">Guia para identificar sinais de estresse ou felicidade (folhas amarelas, caídas, etc.)",
+        "link": "linguagemflores.html",
+        "keywords": ["folhas amarelas", "folhas caídas", "estresse", "sinais", "felicidade"]
+    },
+    {
+        "nome": "O Segredo da Rega Gentil: Como não afogar seu Broto.",
+        "descricao": "Guia básico sobre a quantidade e frequência de água.",
+        "link": "segredorega.html",
+        "keywords": ["rega", "água", "afogar", "solo seco", "frequência"]
+    },
+    {
+        "nome": "Luz é Vida: Encontrando o Lugar Perfeito para sua Planta.",
+        "descricao": "Dicas sobre as necessidades de luz de diferentes tipos de plantas (sol pleno, meia-sombra, sombra).",
+        "link": "luzvida.html",
+        "keywords": ["luz", "sol", "sombra", "meia-sombra", "fotossíntese", "local"]
+    },
+    {
+        "nome": "Adubação Descomplicada: O Alimento que sua Planta Precisa.",
+        "descricao": "Quando e como adubar suas plantas para um crescimento saudável.",
+        "link": "adubacao.html",
+        "keywords": ["adubo", "nutrientes", "alimento", "crescimento", "fertilizante"]
+    },
+    {
+        "nome": "Mãos à Terra: O Guia Definitivo para o Replantio.",
+        "descricao": "Passo a passo para replantar suas verdinhas sem estresse.",
+        "link": "replantio.html",
+        "keywords": ["replantar", "vaso", "terra", "substrato", "raízes"]
+    },
+    {
+        "nome": "Pragas à Vista! Como Identificar e Combater Inimigos Comuns.",
+        "descricao": "Um guia visual para identificar e tratar pragas como cochonilhas, pulgões e ácaros.",
+        "link": "pragas.html",
+        "keywords": ["pragas", "cochonilhas", "pulgões", "ácaros", "insetos", "doenças"]
+    },
+    {
+        "nome": "Clorose Férrica (Deficiência de Ferro)",
+        "descricao": "Resumo: A falta de ferro no solo, geralmente causada por pH alcalino, impede a planta de produzir clorofila nas folhas novas.<br>Sintoma Chave: Folhas novas amarelas ou esbranquiçadas, mas com as veias permanecendo verdes.<br>Solução Rápida: Aplique quelato de ferro ou ajuste o pH do solo para torná-lo mais ácido.",
+        "link": "cloroseferrica.html",
+        "keywords": ["ferro", "clorose", "folhas amarelas", "deficiência", "pH"]
+    },
+    {
+        "nome": "Ataque de Pulgões (Afídeos)",
+        "descricao": "Resumo: Pequenos insetos sugadores que se aglomeram nas hastes e brotos, enfraquecendo a planta e transmitindo doenças.<br>Sintoma Chave: Pequenos insetos verdes, pretos ou amarelos, e presença de 'melada' pegajosa nas folhas.<br>Solução Rápida: Lave a planta com água forte e aplique sabão inseticida ou óleo de Neem.",
+        "link": "ataquedepulgoes.html",
+        "keywords": ["pulgão", "melada", "insetos", "praga", "neem"]
+    },
+    {
+        "nome": "Necessidade de Transplante (Raízes Apertadas)",
+        "descricao": "Resumo: Quando as raízes preenchem completamente o vaso, o crescimento da planta estagna e a absorção de água e nutrientes é prejudicada.<br>Sintoma Chave: Raízes saindo pelos furos de drenagem ou espiralando firmemente dentro do vaso.<br>Solução Rápida: Transfira a planta para um vaso que seja de 3 a 5 cm maior em diâmetro.",
+        "link": "necessidadedetransplante.html",
+        "keywords": ["transplante", "vaso pequeno", "raízes", "root bound", "trocar vaso"]
+    },
+    {
+        "nome": "Podridão da Raiz por Fungos",
+        "descricao": "Resumo: Infecção fúngica causada por solo consistentemente encharcado, levando à deterioração do sistema radicular.<br>Sintoma Chave: Planta mole e murcha que não se recupera com a rega; raízes marrons, moles e com cheiro ruim.<br>Solução Rápida: Retire a planta do vaso, corte as raízes podres e replante em solo seco e novo.",
+        "link": "podridaodaraiz.html",
+        "keywords": ["podridão", "fungos", "raízes moles", "cheiro ruim", "encharcado"]
+    },
+    {
+        "nome": "Queimadura por Sal/Fertilizante Excessivo",
+        "descricao": "Resumo: Acúmulo de sais minerais e excesso de fertilizantes que causam danos químicos às raízes e às margens das folhas.<br>Sintoma Chave: Bordas das folhas e pontas com aspecto seco, queimado, marrom ou branco.<br>Solução Rápida: Lave o solo abundantemente com água corrente para drenar o excesso de sais (lixiviação).",
+        "link": "queimaduraporsal.html",
+        "keywords": ["queima", "fertilizante", "excesso", "bordas secas", "lixiviação"]
+    },
+    {
+        "nome": "Ataque de Cochonilhas de Placa",
+        "descricao": "Resumo: Praga que suga a seiva, protegida por um escudo ceroso, dificultando a eliminação com defensivos comuns.<br>Sintoma Chave: Pequenos 'escudos' marrons ou cinzentos, duros ao toque, grudados no caule e nas folhas.<br>Solução Rápida: Remova manualmente com um cotonete embebido em álcool isopropílico.",
+        "link": "ataquedecochonilhas.html",
+        "keywords": ["cochonilha", "escudo", "praga", "álcool", "seiva"]
+    },
+    {
+        "nome": "Deficiência de Nitrogênio (N)",
+        "descricao": "Resumo: O nitrogênio é crucial para o crescimento verde. Sua falta resulta na planta 'sacrificando' as folhas mais velhas.<br>Sintoma Chave: Amarelecimento uniforme e generalizado das folhas mais velhas, começando pela base da planta.<br>Solução Rápida: Aplique um fertilizante balanceado ou rico em Nitrogênio (NPK com N alto).",
+        "link": "deficienciadenitrogenio.html",
+        "keywords": ["nitrogênio", "deficiência N", "folhas velhas", "amarelamento", "fertilização"]
+    },
+    {
+        "nome": "Estiolamento por Falta de Luz",
+        "descricao": "Resumo: Condição onde a planta estica excessivamente o caule e desenvolve folhas pequenas em busca de mais luz solar.<br>Sintoma Chave: Hastes ou caules longos, finos, pálidos e fracos com espaçamento grande entre as folhas (internódios longos).<br>Solução Rápida: Mova a planta gradualmente para um local com mais luz natural.",
+        "link": "estiolamentoporluz.html",
+        "keywords": ["etiolamento", "falta de luz", "estica", "hastes finas", "luz solar"]
+    },
+    {
+        "nome": "Oídio (Mofo Branco)",
+        "descricao": "Resumo: Doença fúngica comum em ambientes úmidos e com pouca circulação de ar, afetando principalmente folhas novas.<br>Sintoma Chave: Manchas ou cobertura branca, pulverulenta (parecendo farinha) na superfície das folhas.<br>Solução Rápida: Melhore a ventilação e aplique uma solução de bicarbonato de sódio ou fungicida específico.",
+        "link": "oidio.html",
+        "keywords": ["oídio", "fungo", "mofo branco", "pó", "ventilação"]
+    },
+    {
+        "nome": "Deficiência de Potássio (K)",
+        "descricao": "Resumo: O potássio afeta a saúde geral da planta, a floração e a resistência. A deficiência é notada primeiro nas folhas velhas.<br>Sintoma Chave: As bordas das folhas velhas ficam amarelas e, em seguida, marrons e necróticas (queimadas).<br>Solução Rápida: Use um fertilizante com alto teor de K (potássio).",
+        "link": "deficienciadepotassio.html",
+        "keywords": ["potássio", "deficiência K", "bordas", "necrose", "queimadas"]
+    },
+    {
+        "nome": "Dano por Vento ou Baixa Umidade do Ar",
+        "descricao": "Resumo: O ar seco ou o vento forte acelera a perda de umidade pelas folhas (transpiração), causando desidratação localizada.<br>Sintoma Chave: Pontas das folhas secas e crocantes (ponta queimada) ou rasgos nas bordas.<br>Solução Rápida: Mantenha a planta longe de correntes de ar ou use um umidificador para aumentar a umidade ambiente.",
+        "link": "danoporvento.html",
+        "keywords": ["vento", "umidade", "pontas secas", "crocante", "desidratação"]
+    },
+    {
+        "nome": "Ataque de Ácaros (Aranha Vermelha)",
+        "descricao": "Resumo: Pragas minúsculas que se alimentam das células das folhas, prosperando em ambientes quentes e secos.<br>Sintoma Chave: Pontos minúsculos e descoloridos (picadas) e, em infestações severas, teias finas na parte inferior das folhas.<br>Solução Rápida: Aumente a umidade e borrife óleo de Neem ou acaricida na parte inferior das folhas.",
+        "link": "ataquedeacaros.html",
+        "keywords": ["ácaros", "aranha vermelha", "teia", "pontinhos", "óleo neem"]
+    },
+    {
+        "nome": "Melada e Fumagina",
+        "descricao": "Resumo: A melada é o excremento açucarado de pulgões ou cochonilhas; a fumagina é um fungo preto que cresce sobre essa melada.<br>Sintoma Chave: Substância preta, fuliginosa (parecida com fuligem) cobrindo as folhas.<br>Solução Rápida: Lave as folhas para remover a fuligem e trate a praga primária (pulgões/cochonilhas).",
+        "link": "meladaefumagina.html",
+        "keywords": ["fumagina", "melada", "preto", "folhas sujas", "fungo"]
+    },
+    {
+        "nome": "Manejo de Mudas (Damping Off)",
+        "descricao": "Resumo: Infecção fúngica do solo que atinge as mudas jovens logo após a germinação, fazendo-as colapsar.<br>Sintoma Chave: Mudas que parecem 'beliscadas' ou podres na linha do solo, caindo subitamente.<br>Solução Rápida: Garanta boa drenagem, esterilize o substrato antes do uso e reduza a umidade superficial.",
+        "link": "manejodemudas.html",
+        "keywords": ["mudas", "fungo", "damping off", "substrato", "colapso"]
+    },
+    {
+        "nome": "Deficiência de Magnésio (Mg)",
+        "descricao": "Resumo: O magnésio é essencial para a fotossíntese. Sua deficiência é móvel e afeta as folhas mais velhas.<br>Sintoma Chave: Amarelecimento entre as nervuras das folhas mais velhas, formando um padrão de 'espinha de peixe' ou 'mosaico'.<br>Solução Rápida: Aplique sulfato de magnésio (sal de Epsom) no solo ou via foliar.",
+        "link": "deficienciademagnesio.html",
+        "keywords": ["magnésio", "deficiência", "sal de epsom", "nervuras", "folhas velhas"]
+    },
+    {
+        "nome": "Limpeza de Folhas (Acúmulo de Poeira)",
+        "descricao": "Resumo: A poeira nas folhas impede a luz de atingir os receptores de clorofila, prejudicando a fotossíntese.<br>Sintoma Chave: Camada visível de poeira ou resíduos secos cobrindo a superfície das folhas.<br>Solução Rápida: Limpe suavemente as folhas grandes com um pano úmido ou lave-as sob o chuveiro.",
+        "link": "limpezadefolhas.html",
+        "keywords": ["poeira", "limpeza", "fotossíntese", "folhas grandes", "brilho"]
+    },
+    {
+        "nome": "Poda de Limpeza e Formação",
+        "descricao": "Resumo: Remover galhos mortos, doentes ou desnecessários para direcionar a energia da planta e melhorar a circulação de ar.<br>Sintoma Chave: Galhos secos, folhas mortas presas ou crescimento desordenado e denso.<br>Solução Rápida: Use tesouras esterilizadas para remover o material indesejado, cortando logo acima de um nó.",
+        "link": "podadelimpeza.html",
+        "keywords": ["poda", "formação", "limpeza", "galho seco", "tesoura"]
+    },
+    {
+        "nome": "Água da Torneira (Cloro e Sais)",
+        "descricao": "Resumo: O excesso de cloro e flúor na água municipal pode ser tóxico para algumas plantas sensíveis, causando danos acumulativos.<br>Sintoma Chave: Pontas das folhas que ficam marrons sem indícios de excesso de rega.<br>Solução Rápida: Deixe a água da torneira descansar por 24 horas antes de regar (para evaporar o cloro) ou use água filtrada.",
+        "link": "aguadatorneira.html",
+        "keywords": ["cloro", "água", "flúor", "tóxico", "pontas marrons"]
+    },
+    {
+        "nome": "Ataque de Mosca Branca",
+        "descricao": "Resumo: Insetos voadores minúsculos que se alimentam da seiva, causando amarelamento e fraqueza na planta.<br>Sintoma Chave: Nuvem de pequenos insetos brancos que voam ao tocar as folhas, geralmente localizados na parte inferior.<br>Solução Rápida: Use armadilhas adesivas amarelas e aplique inseticida natural (óleo de Neem) repetidamente.",
+        "link": "ataquedemoscabranca.html",
+        "keywords": ["mosca branca", "voador", "inseto", "praga", "armadilha"]
+    },
+    {
+        "nome": "Dano por Frio (Geada)",
+        "descricao": "Resumo: Exposição repentina a temperaturas muito baixas, causando necrose e danos celulares permanentes.<br>Sintoma Chave: Folhas com aparência aquosa, escura, encharcada ou translúcida, que depois ficam pretas.<br>Solução Rápida: Mova a planta para um local aquecido e protegido; pode apenas as áreas visivelmente mortas após alguns dias.",
+        "link": "danoporfrio.html",
+        "keywords": ["frio", "geada", "necrose", "temperatura baixa", "escuro"]
+    },
+    {
+        "nome": "Propagação por Estacas em Água",
+        "descricao": "Resumo: Método de multiplicação de plantas cortando um segmento saudável e permitindo que ele desenvolva raízes na água.<br>Sintoma Chave: Desejo de replicar uma planta existente; galho saudável e sem flores.<br>Solução Rápida: Corte um segmento logo abaixo de um nó e coloque-o em um recipiente com água limpa, trocando-a semanalmente.",
+        "link": "propagacaoporestacas.html",
+        "keywords": ["propagação", "estaca", "água", "multiplicação", "nó"]
+    },
+    {
+        "nome": "Enrijecimento do Substrato",
+        "descricao": "Resumo: Com o tempo, o solo se compacta, perdendo a aeração e prejudicando a capacidade das raízes de respirar e absorver água.<br>Sintoma Chave: Água escorre rapidamente pelas laterais do vaso sem penetrar, ou o solo fica duro como pedra.<br>Solução Rápida: Afrete (solte) levemente a superfície do solo ou, idealmente, replante com um substrato novo e leve.",
+        "link": "enrijecimentodosubstrato.html",
+        "keywords": ["substrato duro", "compactação", "arejamento", "drenagem", "terra seca"]
+    },
+    {
+        "nome": "Ataque de Lesmas e Caracóis",
+        "descricao": "Resumo: Pragas noturnas que se alimentam vorazmente das folhas tenras, especialmente em jardins externos e úmidos.<br>Sintoma Chave: Grandes buracos irregulares nas folhas e caules, rastros de muco prateado.<br>Solução Rápida: Use iscas específicas para lesmas ou instale armadilhas de cerveja rasas ao nível do solo.",
+        "link": "ataquedelesmas.html",
+        "keywords": ["lesmas", "caracóis", "buracos", "muco", "praga noturna"]
+    },
+    {
+        "nome": "Estresse por Mudança de Local",
+        "descricao": "Resumo: A planta reage negativamente a mudanças drásticas de iluminação, umidade ou temperatura ao ser movida ou comprada.<br>Sintoma Chave: Perda repentina de várias folhas saudáveis (queda de folhas), mesmo que a rega esteja correta.<br>Solução Rápida: Mantenha a planta no novo local, evitando mais mudanças, e assegure cuidados básicos consistentes; a planta se adaptará em semanas.",
+        "link": "estressepormudanca.html",
+        "keywords": ["estresse", "adaptação", "mudança", "queda de folhas", "choque"]
+    },
+    {
+        "nome": "Regulagem de Rega para Cactos e Suculentas",
+        "descricao": "Resumo: O erro mais comum no cultivo de suculentas é a rega excessiva, que leva rapidamente à podridão.<br>Sintoma Chave: Folhas inchadas, translúcidas ou moles que caem facilmente. Solo úmido por semanas.<br>Solução Rápida: Suspenda a rega imediatamente e só regue quando o solo estiver 100% seco (método 'soak and dry').",
+        "link": "regulagemderega.html",
+        "keywords": ["suculentas", "cactos", "rega", "pouca água", "podridão"]
+    }
+]
